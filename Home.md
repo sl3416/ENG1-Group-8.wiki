@@ -1,0 +1,24 @@
+# Welcome to the ENG1-Group-8!
+
+## Here we have the weekly snapshots of our progress!!
+
+![image](https://user-images.githubusercontent.com/68441699/215223059-44184a7d-2824-4b8d-87c7-1cac998605cb.png)
+
+
+![image](https://user-images.githubusercontent.com/68441699/215223258-3e33d4a8-a8ec-4b13-838f-e273caa4bfb4.png)
+
+
+![image](https://user-images.githubusercontent.com/68441699/215223296-df847189-6f69-4ce6-a697-6ed1e90b07f5.png)
+
+
+![image](https://user-images.githubusercontent.com/68441699/215223350-506cc7c9-1c65-475c-bdf6-9340e90a2284.png)
+
+
+![image](https://user-images.githubusercontent.com/68441699/215223463-4a0328f2-deff-4b15-bac3-322ad6c8dd34.png)
+
+
+![image](https://user-images.githubusercontent.com/68441699/215223517-368f1805-94c6-4457-bdf5-871396cc196b.png)
+
+
+![image](https://user-images.githubusercontent.com/68441699/215224539-fa2b5435-80c0-4f48-ac97-29413d1b05c2.png)
+# 
