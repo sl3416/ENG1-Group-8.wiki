@@ -2,6 +2,9 @@
 
 ## Here we have the weekly snapshots of our progress!!
 
+![image](https://user-images.githubusercontent.com/68441699/215227104-d09c62eb-e0e4-438f-b069-eae8e4b0b693.png)
+
+
 ![image](https://user-images.githubusercontent.com/68441699/215226466-5d37925d-0db0-4331-97d9-eadc6bbd7746.png)
 
 
