@@ -5,9 +5,9 @@
 ![image](https://user-images.githubusercontent.com/68441699/215227104-d09c62eb-e0e4-438f-b069-eae8e4b0b693.png)
 
 
-![image](https://user-images.githubusercontent.com/68441699/215596733-5c38a603-4fe6-4cf0-b802-2e976a87b52e.png)
-       
-         ![image](https://user-images.githubusercontent.com/68441699/215596986-11ab2564-9a27-4381-903f-9a2e97998b86.png)
+![image](https://user-images.githubusercontent.com/68441699/215596733-5c38a603-4fe6-4cf0-b802-2e976a87b52e.png)  
+![image](https://user-images.githubusercontent.com/68441699/215597507-3abbaec4-6cc6-44b5-927b-bd6c74d1ee6f.png)
+
 
 
 
