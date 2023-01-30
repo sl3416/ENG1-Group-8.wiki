@@ -1,4 +1,4 @@
-Welcome to the ENG1-Group-8 wiki!
+Welcome to the ENG1-Group-8 wiki! Here you can have an access to the resources, diagrams and planning snaphots.
 
 [CRC Cards - Entity-Component System](https://github.com/sl3416/ENG1-Group-8/wiki/CRC--Entity-Component)
 
