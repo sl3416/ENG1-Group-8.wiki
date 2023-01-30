@@ -2,8 +2,10 @@ Welcome to the ENG1-Group-8 wiki!
 
 [CRC Cards - Entity-Component System](https://github.com/sl3416/ENG1-Group-8/wiki/CRC--Entity-Component)
 
-CRC Cards -  Class Diagram
+[CRC Cards - Class Diagram](https://github.com/sl3416/ENG1-Group-8/wiki/CRC-Cards--Class-Diagram)
 
-Interim Architectural Diagrams
+[ Interim Architectural Diagrams](https://github.com/sl3416/ENG1-Group-8/wiki/Interim-Versions-of-Arcitecture-Diagrams-(Class))
 
-Weekly Snapshots of the Plan
+[Entity Component Diagram](https://github.com/sl3416/ENG1-Group-8/wiki/The-ECS-Diagram)
+
+[Weekly Snapshots of the Plan](https://github.com/sl3416/ENG1-Group-8/wiki/Weekly-Snapshots)
