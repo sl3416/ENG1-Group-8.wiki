@@ -6,6 +6,8 @@ Welcome to the ENG1-Group-8 wiki! Here you can have an access to the resources, 
 
 [ Interim Architectural Diagrams](https://github.com/sl3416/ENG1-Group-8/wiki/Interim-Versions-of-Arcitecture-Diagrams-(Class))
 
+[Use Case Diagram](https://github.com/sl3416/ENG1-Group-8/wiki/Use-Case-Diagram)
+
 [Entity Component Diagram](https://github.com/sl3416/ENG1-Group-8/wiki/The-ECS-Diagram)
 
 [Weekly Snapshots of the Plan](https://github.com/sl3416/ENG1-Group-8/wiki/Weekly-Snapshots)
