@@ -1,2 +1,5 @@
+Entity Component Diagram
 
-![ECS](https://user-images.githubusercontent.com/68441699/215367207-dcd9dc16-a802-4e74-810d-2b8cf8a9581a.jpeg)
+[ECS.pdf](https://github.com/sl3416/ENG1-Group-8/files/10548725/ECS.pdf)
+
+![image](https://user-images.githubusercontent.com/68441699/215822933-e3eaeef3-2624-4aa0-8f5a-79bba852eb65.png)
