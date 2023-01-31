@@ -1,14 +1,12 @@
 The initial class diagram
-
-![image](https://user-images.githubusercontent.com/68441699/215364118-13e8c27d-14e9-465f-bbed-aa532a7b2fdf.png)
+[firststate.pdf](https://github.com/sl3416/ENG1-Group-8/files/10548691/firststate.pdf)
 
 
 The middle stage of the class diagram 
-![UML class - middle state](https://user-images.githubusercontent.com/68441699/215364228-315e0fe0-1f37-45a9-ad2a-60b743fa2d3f.jpeg)
+[midstage7.pdf](https://github.com/sl3416/ENG1-Group-8/files/10548693/midstage7.pdf)
 
 
 The final stage of the class diagram
-
-
+[umlfinala.pdf](https://github.com/sl3416/ENG1-Group-8/files/10548629/umlfinala.pdf)
 
 
